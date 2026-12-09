@@ -32,8 +32,14 @@
   ],
   "posters": [
     {
-      "id": "sonic4",
-      "url": "https://raw.githubusercontent.com/tom-wrld/Sonic-Movie-Countdown/main/Posters/sonic4.png"
+      "id": "poster 1",
+      "url": "https://raw.githubusercontent.com/tom-wrld/Sonic-Movie-Countdown/main/Posters/onesheet.jpg"
+    },
+    {
+      "id": "poster 2",
+      "url": "https://raw.githubusercontent.com/tom-wrld/Sonic-Movie-Countdown/main/Posters/image1.jpg"
     }
-  ]
+  ],
+  "logoURL": "https://raw.githubusercontent.com/tom-wrld/Sonic-Movie-Countdown/main/Logos/tt.png",
+  "movieDescription": "Sonic is back in his biggest adventure yet! Just when life in Green Hills seems back to normal, a mysterious hammer-wielding hedgehog named Amy arrives to deliver a warning; Sonic’s arch nemesis Dr. Robotnik is alive and planning to rewrite history in order to rule the world. Now it’s up to Sonic and his friends, along with Shadow, to embark on a high-speed thrill ride through time to stop Robotnik and his seemingly unstoppable new creation, Metal Sonic."
 }
