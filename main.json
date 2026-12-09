@@ -1,0 +1,39 @@
+{
+  "movieNumber": 4,
+  "movieTitle": "Sonic the Hedgehog 4",
+  "releaseDate": "2027-03-19",
+  "website": "https://www.sonicthehedgehogmovie.com",
+  "notificationTitle": "Sonic 4 is OUT NOW! 🦔💨",
+  "notificationBody": "Watch Sonic the Hedgehog 4 at a theatre near you!",
+  "socials": {
+    "Instagram": "https://www.instagram.com/sonicmovie/?hl=en",
+    "TikTok": "https://www.tiktok.com/@sonicmovie?lang=en",
+    "Facebook": "https://www.facebook.com/sonicmovie/",
+    "X": "https://x.com/SonicMovie",
+    "Snapchat": "https://www.snapchat.com/@sonic3movie"
+  },
+  "trailers": [
+    {
+      "id": "lbnbHkpQRPw",
+      "title": "Sonic the Hedgehog 4 | Official Trailer (2027 movie)"
+    },
+    {
+      "id": "BqGejcZV8Sg",
+      "title": "Sonic the Hedgehog 4 | IMAX Announcement (2027 movie)"
+    },
+    {
+      "id": "nhTSJebefIs",
+      "title": "Sonic the Hedgehog 4 | Trailer Tomorrow (2027 movie)"
+    },
+    {
+      "id": "YShjCIA9aXk",
+      "title": "Sonic the Hedgehog 4 | Title Reveal (2027 Movie) - Jim Carrey, Ben Schwartz, Kristen Bell"
+    }
+  ],
+  "posters": [
+    {
+      "id": "sonic4",
+      "url": "https://raw.githubusercontent.com/tom-wrld/Sonic-Movie-Countdown/main/Posters/sonic4.png"
+    }
+  ]
+}
