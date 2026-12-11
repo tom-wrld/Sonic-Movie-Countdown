@@ -11,7 +11,7 @@
   <a href="https://altdirect.app/?url=https://raw.githubusercontent.com/tom-wrld/Repositories/refs/heads/main/sonic%2520movie%2520countdown%2520repo.json">
     <img src="https://github.com/CelloSerenity/altdirect/raw/main/assets/png/AltSource_Blue.png?raw=true" alt="Add AltSource" width="180">
   </a>
-  <a href="https://github.com/tom-wrld/Sonic-Movie-Countdown/releases/download/1.0.1/SonicMovieCountdown-v1.0.1.ipa">
+  <a href="https://github.com/tom-wrld/Sonic-Movie-Countdown/releases/download/1.0.2/SonicMovieCountdown-v1.0.2.ipa">
     <img src="https://github.com/CelloSerenity/altdirect/raw/main/assets/png/Download_Blue.png?raw=true" alt="Download .ipa" width="180">
   </a>
 </div>
