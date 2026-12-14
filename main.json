@@ -67,7 +67,9 @@
     "settingsTab": "SETTINGS",
     "appearanceTitle": "APPEARANCE",
     "appearanceRow": "Appearance",
-    "posterUnavailable": "Poster unavailable"
+    "posterUnavailable": "Poster unavailable",
+    "reset": "Reset",
+    "resetAll": "Reset All"
   },
   "features": {
     "trailers": true,
@@ -75,7 +77,14 @@
     "links": true,
     "website": true,
     "socials": true,
-    "countdownGrid": true
+    "countdownGrid": true,
+    "resetAppearance": true,
+    "resetAccent": true,
+    "resetBranding": true,
+    "resetAll": true,
+    "refreshCountdown": true,
+    "refreshTrailers": true,
+    "refreshPosters": true
   },
   "notificationSoundEnabled": true,
   "posterNotification": {
@@ -90,7 +99,7 @@
   },
   "appUpdate": {
     "enabled": true,
-    "latestVersion": "1.0.3",
+    "latestVersion": "1.0.4",
     "title": "New Version Available!",
     "message": "You're currently using an outdated version of Sonic Movie Countdown (v{currentVersion}).\nPlease update to the latest version (v{latestVersion}) for the best experience.",
     "action": "Take Me There!",
@@ -109,5 +118,9 @@
     "trailers": "film.fill",
     "posters": "photo.on.rectangle",
     "settings": "gearshape.fill"
+  },
+  "appearanceIcons": {
+    "reset": "xmark.circle",
+    "resetAll": "xmark.circle.fill"
   }
 }
